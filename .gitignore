@@ -1,0 +1,6 @@
+node_modules/
+build/
+.env
+.mcp.json
+*.log
+.DS_Store
